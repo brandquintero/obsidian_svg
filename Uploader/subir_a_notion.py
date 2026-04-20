@@ -10,8 +10,8 @@ DATABASE_ID = "2287c5f864d9807da510f374cf1d3d76"
 GITHUB_USER = "brandquintero"
 GITHUB_REPO = "obsidian_svg"
 GITHUB_BRANCH = "main"
-CARPETA = "Análisis de Datos/SQL"
-YOUTUBE_LINK = "https://www.youtube.com/watch?v=SE77w8Np2qw"
+CARPETA = "Podcasts/Esta frase la utilizan todos los mentirosos"
+YOUTUBE_LINK = "https://www.youtube.com/watch?v=1WFAYe03smk&t=540s"
  
 HEADERS = {
     "Authorization": f"Bearer {NOTION_TOKEN}",
